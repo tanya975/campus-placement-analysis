@@ -117,18 +117,3 @@ FROM (
     WHERE status = 'Placed'
 ) ranked
 WHERE rnk <= 3;
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-   
